@@ -1,0 +1,16 @@
+###############################################
+
+# Prior block chosen by BAMMtools::setBAMMpriors
+
+expectedNumberOfShifts = 1.0
+
+lambdaInitPrior = 2.68830184644345
+
+lambdaShiftPrior = 0.0144063869032873
+
+muInitPrior = 2.68830184644345
+
+#### End Prior block
+######################
+
+

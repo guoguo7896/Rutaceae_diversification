@@ -1,0 +1,16 @@
+###############################################
+
+# Prior block chosen by BAMMtools::setBAMMpriors
+
+expectedNumberOfShifts = 1.0
+
+betaInitPrior = 2.25972889638344e-06
+
+betaShiftPrior = 0.0144063869032873
+
+useObservedMinMaxAsTraitPriors = 1
+
+#### End Prior block
+######################
+
+

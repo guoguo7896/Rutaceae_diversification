@@ -1,0 +1,12 @@
+shift_id,lineage,parent_age,child_age,shift_age,endpoint_change,position
+1,Haplophylloideae,58.1,13.88,21.58,"Leaf structure: compound → simple;
+life form: woody → herbaceous;
+tropicality: tropical → non-tropical",Same branch
+2,Aurantioideae,58.9,34.8,41.18,Fruit type: dry → fleshy,Same branch
+3,Zanthoxyloideae,32.98,19.3,23.56,Leaf structure: compound → simple,Ancestral branch
+4,Zanthoxyloideae,56,35.75,43.13,Armature: unarmed → armed,Same branch
+5,Zanthoxyloideae,35.97,22.44,26.92,Fruit type: dry → fleshy,Ancestral branch
+6,Zanthoxyloideae,15.02,9.21,11.45,No endpoint-state difference detected,—
+7,Zanthoxyloideae,33.54,11.42,16.32,No endpoint-state difference detected,—
+8,Zanthoxyloideae,35.85,22.05,26.25,No endpoint-state difference detected,—
+9,Zanthoxyloideae,12.61,7.91,9.9,Leaf structure: compound → simple,Same branch

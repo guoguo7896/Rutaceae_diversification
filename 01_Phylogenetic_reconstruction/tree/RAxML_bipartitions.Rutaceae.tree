@@ -1,0 +1,869 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=767;
+	taxlabels
+	Acmadenia_latifolia
+	Acmadenia_nivenii
+	Acmadenia_rupicola
+	Acmadenia_teretifolia
+	Acmadenia_trigona
+	Acradenia_euodiiformis
+	Acradenia_frankliniae
+	Acronychia_acidula
+	Acronychia_acronychioides
+	Acronychia_acuminata
+	Acronychia_baeuerlenii
+	Acronychia_brassii
+	Acronychia_cartilaginea
+	Acronychia_chooreechillum
+	Acronychia_crassipetala
+	Acronychia_eungellensis
+	Acronychia_foveata
+	Acronychia_imperforata
+	Acronychia_laevis
+	Acronychia_ledermannii
+	Acronychia_littoralis
+	Acronychia_murina
+	Acronychia_oblongifolia
+	Acronychia_octandra
+	Acronychia_parviflora
+	Acronychia_pauciflora
+	Acronychia_pedunculata
+	Acronychia_pubescens
+	Acronychia_pullei
+	Acronychia_reticulata
+	Acronychia_suberosa
+	Acronychia_vestita
+	Acronychia_wilcoxiana
+	Adenandra_brachyphylla
+	Adenandra_rotundifolia
+	Adenandra_uniflora
+	Adiscanthus_fusciflorus
+	Aegle_marmelos
+	Aeglopsis_chevalieri
+	Afraegle_paniculata
+	Agathosma_acutissima
+	Agathosma_adenandriflora
+	Agathosma_bathii
+	Agathosma_betulina
+	Agathosma_bifida
+	Agathosma_bisulca
+	Agathosma_capensis
+	Agathosma_ciliaris
+	Agathosma_crenulata
+	Agathosma_hispida
+	Agathosma_imbricata
+	Agathosma_lanceolata
+	Agathosma_martiana
+	Agathosma_muirii
+	Agathosma_namaquensis
+	Agathosma_ovata
+	Agathosma_pubigera
+	Agathosma_serpyllacea
+	Ailanthus_altissima
+	Amyris_elemifera
+	Amyris_pinnata
+	Andreadoxa_flava
+	Angostura_bracteata
+	Angostura_granulosa
+	Asterolasia_asteriscophora
+	Asterolasia_grandiflora
+	Asterolasia_hyalina
+	Asterolasia_muricata
+	Asterolasia_phebalioides
+	Asterolasia_squamuligera
+	Atalantia_buxifolia
+	Atalantia_ceylanica
+	Atalantia_citroides
+	Atalantia_monophylla
+	Atalantia_racemosa
+	Atalantia_roxburghiana
+	Balfourodendron_riedelianum
+	Balsamocitrus_dawei
+	Bergera_koenigii
+	Boenninghausenia_albiflora
+	Boronia_alata
+	Boronia_algida
+	Boronia_alulata
+	Boronia_bowmanii
+	Boronia_citriodora
+	Boronia_crenulata
+	Boronia_cymosa
+	Boronia_deanei
+	Boronia_denticulata
+	Boronia_edwardsii
+	Boronia_excelsa
+	Boronia_falcifolia
+	Boronia_filifolia
+	Boronia_floribunda
+	Boronia_gracilipes
+	Boronia_granitica
+	Boronia_heterophylla
+	Boronia_imlayensis
+	Boronia_inornata
+	Boronia_keysii
+	Boronia_lanceolata
+	Boronia_lanuginosa
+	Boronia_latipinna
+	Boronia_ledifolia
+	Boronia_microphylla
+	Boronia_muelleri
+	Boronia_pancheri
+	Boronia_parviflora
+	Boronia_parvifolia
+	Boronia_pilosa
+	Boronia_pinnata
+	Boronia_repanda
+	Boronia_rhomboidea
+	Boronia_rivularis
+	Boronia_rosmarinifolia
+	Boronia_safrolifera
+	Boronia_serrulata
+	Boronia_spathulata
+	Boronia_squamipetala
+	Boronia_ternata
+	Boronia_thujona
+	Bosistoa_medicinalis
+	Bosistoa_pentacocca
+	Bosistoa_transversa
+	Bottegoa_insignis
+	Bouchardatia_neurococca
+	Brombya_platynema
+	Burkillanthus_malaccensis
+	Calodendrum_capense
+	Casimiroa_edulis
+	Casimiroa_tetrameria
+	Cedrela_balansae
+	Cedrelopsis_gracilis
+	Cedrelopsis_grevei
+	Cedrelopsis_microfoliolata
+	Cedrelopsis_rakotozafyi
+	Cedrelopsis_trivalvis
+	Chloroxylon_swietenia
+	Choisya_dumosa
+	Choisya_ternata
+	Chorilaena_quercifolia
+	Citropsis_articulata
+	Citropsis_daweana
+	Citropsis_gabunensis
+	Citropsis_gilletiana
+	Citrus_australasica
+	Citrus_australis
+	Citrus_cavaleriei
+	Citrus_glauca
+	Citrus_gracilis
+	Citrus_halimii
+	Citrus_hystrix
+	Citrus_indica
+	Citrus_inodora
+	Citrus_japonica
+	Citrus_maxima
+	Citrus_medica
+	Citrus_neocaledonica
+	Citrus_swinglei
+	Citrus_wintersii
+	Clausena_anisata
+	Clausena_anisum-olens
+	Clausena_brevistyla
+	Clausena_emarginata
+	Clausena_harmandiana
+	Clausena_heptaphylla
+	Clausena_lansium
+	Clausena_lenis
+	Clausena_wallichii
+	Clausena_yunnanensis
+	Cneoridium_dumosum
+	Cneorum_pulverulentum
+	Cneorum_tricoccon
+	Coleonema_album
+	Coleonema_juniperinum
+	Coleonema_pulchellum
+	Coleonema_pulchrum
+	Comptonella_baudouinii
+	Comptonella_microcarpa
+	Comptonella_oreophila
+	Comptonella_sessilifoliola
+	Conchocarpus_albiflorus
+	Conchocarpus_coeruleus
+	Conchocarpus_fontanesianus
+	Conchocarpus_heterophyllus
+	Conchocarpus_lilacinus
+	Conchocarpus_limae
+	Conchocarpus_macrophyllus
+	Conchocarpus_mastigophorus
+	Conchocarpus_minutiflorus
+	Conchocarpus_nicaraguensis
+	Conchocarpus_odoratissimus
+	Conchocarpus_pentandrus
+	Conchocarpus_ruber
+	Correa_aemula
+	Correa_alba
+	Correa_backhouseana
+	Correa_calycina
+	Correa_decumbens
+	Correa_eburnea
+	Correa_glabra
+	Correa_lawrenciana
+	Correa_pulchella
+	Correa_reflexa
+	Crossosperma_velutina
+	Crowea_angustifolia
+	Crowea_exalata
+	Crowea_saligna
+	Cyanothamnus_coerulescens
+	Cyanothamnus_nanus
+	Cyanothamnus_occidentalis
+	Cyanothamnus_polygalifolius
+	Cyanothamnus_quadrangulus
+	Cyanothamnus_ramosus
+	Dictamnus_albus
+	Dictamnus_dasycarpus
+	Dictyoloma_vandellianum
+	Diosma_acmaeophylla
+	Diosma_hirsuta
+	Diosma_oppositifolia
+	Diosma_sabulosa
+	Diosma_subulata
+	Diplolaena_dampieri
+	Diplolaena_drummondii
+	Diplolaena_microcephala
+	Drummondita_calida
+	Drummondita_hassellii
+	Dryades_concinna
+	Dutaillyea_trifoliolata
+	Eriostemon_australasius
+	Erythrochiton_brasiliensis
+	Esenbeckia_berlandieri
+	Esenbeckia_febrifuga
+	Esenbeckia_grandiflora
+	Esenbeckia_leiocarpa
+	Esenbeckia_pumila
+	Euchaetis_albertiniana
+	Euchaetis_glabra
+	Euchaetis_glomerata
+	Euodia_hortensis
+	Euodia_hylandii
+	Euodia_montana
+	Euodia_pubifolia
+	Euodia_tietaensis
+	Fagaropsis_angolensis
+	Fagaropsis_glabra
+	Feroniella_lucida
+	Flindersia_acuminata
+	Flindersia_amboinensis
+	Flindersia_australis
+	Flindersia_bennettii
+	Flindersia_bourjotiana
+	Flindersia_brassii
+	Flindersia_brayleyana
+	Flindersia_collina
+	Flindersia_dissosperma
+	Flindersia_fournieri
+	Flindersia_laevicarpa
+	Flindersia_maculosa
+	Flindersia_pimenteliana
+	Flindersia_schottiana
+	Flindersia_xanthoxyla
+	Galipea_ciliata
+	Galipea_dasysperma
+	Galipea_jasminiflora
+	Galipea_laxiflora
+	Galipea_trifoliata
+	Geijera_cauliflora
+	Geijera_paniculata
+	Geijera_parviflora
+	Geijera_salicifolia
+	Geleznowia_verrucosa
+	Glycosmis_chlorosperma
+	Glycosmis_cochinchinensis
+	Glycosmis_crassifolia
+	Glycosmis_cymosa
+	Glycosmis_dinhensis
+	Glycosmis_esquirolii
+	Glycosmis_longipetala
+	Glycosmis_macrantha
+	Glycosmis_macrophylla
+	Glycosmis_mauritiana
+	Glycosmis_oligantha
+	Glycosmis_ovoidea
+	Glycosmis_parva
+	Glycosmis_parviflora
+	Glycosmis_pentaphylla
+	Glycosmis_pseudoracemosa
+	Glycosmis_singuliflora
+	Glycosmis_suberosa
+	Glycosmis_trichanthera
+	Glycosmis_trifoliata
+	Halfordia_kendack
+	Haplophyllum_acutifolium
+	Haplophyllum_affine
+	Haplophyllum_alberti-regelii
+	Haplophyllum_armenum
+	Haplophyllum_bastetanum
+	Haplophyllum_blanchei
+	Haplophyllum_boissierianum
+	Haplophyllum_broussonetianum
+	Haplophyllum_bucharicum
+	Haplophyllum_bungei
+	Haplophyllum_canaliculatum
+	Haplophyllum_cappadocicum
+	Haplophyllum_coronatum
+	Haplophyllum_dasygynum
+	Haplophyllum_dauricum
+	Haplophyllum_dshungaricum
+	Haplophyllum_dubium
+	Haplophyllum_erythraeum
+	Haplophyllum_furfuraceum
+	Haplophyllum_gilesii
+	Haplophyllum_glaberrimum
+	Haplophyllum_griffithianum
+	Haplophyllum_laeviusculum
+	Haplophyllum_laristanicum
+	Haplophyllum_linifolium
+	Haplophyllum_lissonotum
+	Haplophyllum_myrtifolium
+	Haplophyllum_obtusifolium
+	Haplophyllum_patavinum
+	Haplophyllum_pedicellatum
+	Haplophyllum_ramosissimum
+	Haplophyllum_rechingeri
+	Haplophyllum_robustum
+	Haplophyllum_telephioides
+	Haplophyllum_tenue
+	Haplophyllum_thesioides
+	Haplophyllum_tuberculatum
+	Haplophyllum_versicolor
+	Haplophyllum_villosum
+	Harrisonia_abyssinica
+	Harrisonia_brownii
+	Harrisonia_perforata
+	Helietta_apiculata
+	Helietta_puberula
+	Hortia_excelsa
+	Hortia_longifolia
+	Hortia_oreadica
+	Hortia_superba
+	Leionema_carruthersii
+	Leionema_diosmeum
+	Leionema_elatius
+	Leionema_ellipticum
+	Leionema_equestre
+	Leionema_lamprophyllum
+	Leionema_nudum
+	Leionema_phylicifolium
+	Leionema_ralstonii
+	Leionema_rotundifolium
+	Limonia_acidissima
+	Lunasia_amara
+	Maclurodendron_porteri
+	Macrostylis_ramulosa
+	Macrostylis_squarrosa
+	Macrostylis_tenuis
+	Macrostylis_villosa
+	Medicosma_cunninghamii
+	Medicosma_elliptica
+	Medicosma_fareana
+	Medicosma_forsteri
+	Medicosma_glandulosa
+	Medicosma_sessiliflora
+	Melicope_accedens
+	Melicope_adscendens
+	Melicope_albiflora
+	Melicope_aneura
+	Melicope_anisata
+	Melicope_anomala
+	Melicope_balloui
+	Melicope_barbigera
+	Melicope_bonwickii
+	Melicope_borbonica
+	Melicope_brassii
+	Melicope_broadbentiana
+	Melicope_capillacea
+	Melicope_christophersenii
+	Melicope_clemensiae
+	Melicope_clusiifolia
+	Melicope_contermina
+	Melicope_coodeana
+	Melicope_crassifolia
+	Melicope_cravenii
+	Melicope_cruciata
+	Melicope_cucullata
+	Melicope_degeneri
+	Melicope_denhamii
+	Melicope_durifolia
+	Melicope_elleryana
+	Melicope_elliptica
+	Melicope_feddei
+	Melicope_forbesii
+	Melicope_glaberrima
+	Melicope_glabra
+	Melicope_glomerata
+	Melicope_goilalensis
+	Melicope_haleakalae
+	Melicope_haupuensis
+	Melicope_hawaiensis
+	Melicope_hayesii
+	Melicope_hivaoaensis
+	Melicope_hookeri
+	Melicope_hosakae
+	Melicope_inopinata
+	Melicope_jonesii
+	Melicope_kavaiensis
+	Melicope_knudsenii
+	Melicope_lasioneura
+	Melicope_latifolia
+	Melicope_lauterbachii
+	Melicope_lucida
+	Melicope_lunu-ankenda
+	Melicope_macrocarpa
+	Melicope_madagascariensis
+	Melicope_makahae
+	Melicope_margaretae
+	Melicope_maxii
+	Melicope_micrococca
+	Melicope_molokaiensis
+	Melicope_mucronata
+	Melicope_mucronulata
+	Melicope_munroi
+	Melicope_nishimurae
+	Melicope_nukuhivensis
+	Melicope_oahuensis
+	Melicope_oblanceolata
+	Melicope_obscura
+	Melicope_obtusifolia
+	Melicope_orbicularis
+	Melicope_ovalis
+	Melicope_ovata
+	Melicope_pachyphylla
+	Melicope_pachypoda
+	Melicope_pahangensis
+	Melicope_palawensis
+	Melicope_pallida
+	Melicope_paniculata
+	Melicope_peduncularis
+	Melicope_petiolaris
+	Melicope_polyadenia
+	Melicope_polybotrya
+	Melicope_ponapensis
+	Melicope_pteleifolia
+	Melicope_puberula
+	Melicope_quadrangularis
+	Melicope_quadrilocularis
+	Melicope_radiata
+	Melicope_reflexa
+	Melicope_remyi
+	Melicope_retusa
+	Melicope_revoluta
+	Melicope_rhytidocarpa
+	Melicope_richii
+	Melicope_rotundifolia
+	Melicope_rubra
+	Melicope_sambiranensis
+	Melicope_schraderi
+	Melicope_semecarpifolia
+	Melicope_sessilis
+	Melicope_simplex
+	Melicope_sororia
+	Melicope_stellulata
+	Melicope_subunifoliolata
+	Melicope_ternata
+	Melicope_trachycarpa
+	Melicope_trichantha
+	Melicope_triphylla
+	Melicope_vatiana
+	Melicope_vieillardii
+	Melicope_viticina
+	Melicope_vitiflora
+	Melicope_volcanica
+	Melicope_waialealae
+	Melicope_wawraeana
+	Melicope_xanthoxyloides
+	Merope_angulata
+	Metrodorea_flavida
+	Metrodorea_maracasana
+	Metrodorea_mollis
+	Metrodorea_nigra
+	Metrodorea_stipularis
+	Microcybe_ambigua
+	Microcybe_multiflora
+	Microcybe_pauciflora
+	Micromelum_hirsutum
+	Micromelum_integerrimum
+	Micromelum_minutum
+	Monanthocitrus_cornuta
+	Muiriantha_hassellii
+	Murraya_alata
+	Murraya_caloxylon
+	Murraya_crenulata
+	Murraya_euchrestifolia
+	Murraya_glenieii
+	Murraya_kwangsiensis
+	Murraya_microphylla
+	Murraya_paniculata
+	Murraya_tetramera
+	Myrtopsis_macrocarpa
+	Myrtopsis_myrtoidea
+	Naringi_crenulata
+	Nematolepis_elliptica
+	Nematolepis_frondosa
+	Nematolepis_phebalioides
+	Nematolepis_rhytidophylla
+	Nematolepis_squamea
+	Neobyrnesia_suberosa
+	Neoraputia_alba
+	Neoschmidia_pallida
+	Orixa_japonica
+	Pamburus_missionis
+	Paramignya_confertifolia
+	Paramignya_lobata
+	Paramignya_monophylla
+	Paramignya_scandens
+	Paramignya_trimera
+	Peltostigma_guatemalense
+	Pentaceras_australe
+	Perryodendron_parviflorum
+	Phebalium_canaliculatum
+	Phebalium_clavatum
+	Phebalium_distans
+	Phebalium_elegans
+	Phebalium_festivum
+	Phebalium_filifolium
+	Phebalium_glandulosum
+	Phebalium_longifolium
+	Phebalium_squamulosum
+	Phebalium_tuberculosum
+	Phebalium_woombye
+	Phellodendron_amurense
+	Philotheca_angustifolia
+	Philotheca_brevifolia
+	Philotheca_deserti
+	Philotheca_fitzgeraldii
+	Philotheca_myoporoides
+	Philotheca_spicata
+	Philotheca_verrucosa
+	Phyllosma_capensis
+	Picrella_glandulosa
+	Picrella_ignambiensis
+	Picrella_trifoliata
+	Pilocarpus_jaborandi
+	Pilocarpus_pauciflorus
+	Pilocarpus_pennatifolius
+	Pilocarpus_racemosus
+	Pilocarpus_spicatus
+	Pitavia_punctata
+	Pitaviaster_haplophyllus
+	Pleiospermium_alatum
+	Pleiospermium_latialatum
+	Psilopeganum_sinense
+	Ptaeroxylon_obliquum
+	Ptelea_crenulata
+	Ptelea_trifoliata
+	Rauia_nodosa
+	Raulinoa_echinata
+	Ravenia_infelix
+	Ravenia_spectabilis
+	Rhadinothamnus_anceps
+	Rhadinothamnus_euphemiae
+	Rhadinothamnus_rudis
+	Ruta_angustifolia
+	Ruta_chalepensis
+	Ruta_corsica
+	Ruta_graveolens
+	Ruta_microcarpa
+	Ruta_montana
+	Ruta_oreojasme
+	Ruta_pinnata
+	Sarcomelicope_argyrophylla
+	Sarcomelicope_follicularis
+	Sheilanthera_pubens
+	Sigmatanthus_trifoliatus
+	Skimmia_anquetilia
+	Skimmia_arborescens
+	Skimmia_japonica
+	Skimmia_laureola
+	Skimmia_multinervia
+	Skimmia_reevesiana
+	Sohnreyia_excelsa
+	Sohnreyia_terminalioides
+	Sohnreyia_ulei
+	Spathelia_bahamensis
+	Spathelia_brittonii
+	Spathelia_coccinea
+	Spathelia_cubensis
+	Spathelia_glabrescens
+	Spathelia_simplex
+	Spathelia_splendens
+	Spathelia_vernicosa
+	Spathelia_wrightii
+	Spiranthera_guianensis
+	Swinglea_glutinosa
+	Tetractomia_tetrandra
+	Tetradium_austrosinense
+	Tetradium_daniellii
+	Tetradium_fraxinifolium
+	Tetradium_glabrifolium
+	Tetradium_trichotomum
+	Thamnosma_africana
+	Thamnosma_crenata
+	Thamnosma_hirschii
+	Thamnosma_montana
+	Thamnosma_pailensis
+	Thamnosma_rhodesica
+	Thamnosma_socotrana
+	Thamnosma_somalensis
+	Thamnosma_stanfordii
+	Thamnosma_texana
+	Thamnosma_trifoliata
+	Toddalia_simplicifolia
+	Toxosiphon_lindenii
+	Triphasia_trifolia
+	Vepris_amaniensis
+	Vepris_bachmannii
+	Vepris_bremekampii
+	Vepris_carringtoniana
+	Vepris_eugeniifolia
+	Vepris_fadenii
+	Vepris_gerrardii
+	Vepris_glomerata
+	Vepris_hanangensis
+	Vepris_heterophylla
+	Vepris_lanceolata
+	Vepris_natalensis
+	Vepris_nobilis
+	Vepris_reflexa
+	Vepris_sansibarensis
+	Vepris_soyauxii
+	Vepris_stolzii
+	Vepris_trichocarpa
+	Wenzelia_dolichophylla
+	Zanthoxylum_acanthopodium
+	Zanthoxylum_acuminatum
+	Zanthoxylum_americanum
+	Zanthoxylum_armatum
+	Zanthoxylum_asiaticum
+	Zanthoxylum_avicennae
+	Zanthoxylum_beecheyanum
+	Zanthoxylum_bifoliolatum
+	Zanthoxylum_brachyacanthum
+	Zanthoxylum_calcicola
+	Zanthoxylum_capense
+	Zanthoxylum_caribaeum
+	Zanthoxylum_chalybeum
+	Zanthoxylum_chevalieri
+	Zanthoxylum_clava-herculis
+	Zanthoxylum_coco
+	Zanthoxylum_davyi
+	Zanthoxylum_delagoense
+	Zanthoxylum_deremense
+	Zanthoxylum_dipetalum
+	Zanthoxylum_dissitum
+	Zanthoxylum_ekmanii
+	Zanthoxylum_esquirolii
+	Zanthoxylum_fagara
+	Zanthoxylum_flavum
+	Zanthoxylum_foliolosum
+	Zanthoxylum_gilletii
+	Zanthoxylum_hawaiiense
+	Zanthoxylum_heterophyllum
+	Zanthoxylum_holtzianum
+	Zanthoxylum_humile
+	Zanthoxylum_kauaense
+	Zanthoxylum_laetum
+	Zanthoxylum_lemairei
+	Zanthoxylum_leprieurii
+	Zanthoxylum_madagascariense
+	Zanthoxylum_mayu
+	Zanthoxylum_megistophyllum
+	Zanthoxylum_melanostictum
+	Zanthoxylum_micranthum
+	Zanthoxylum_molle
+	Zanthoxylum_mollissimum
+	Zanthoxylum_multijugum
+	Zanthoxylum_myriacanthum
+	Zanthoxylum_nadeaudii
+	Zanthoxylum_ovatifoliolatum
+	Zanthoxylum_oxyphyllum
+	Zanthoxylum_panamense
+	Zanthoxylum_paniculatum
+	Zanthoxylum_petiolare
+	Zanthoxylum_piasezkii
+	Zanthoxylum_pinnatum
+	Zanthoxylum_piperitum
+	Zanthoxylum_pluviatile
+	Zanthoxylum_poggei
+	Zanthoxylum_punctatum
+	Zanthoxylum_retusum
+	Zanthoxylum_rhetsa
+	Zanthoxylum_rhoifolium
+	Zanthoxylum_riedelianum
+	Zanthoxylum_rubescens
+	Zanthoxylum_scandens
+	Zanthoxylum_schinifolium
+	Zanthoxylum_schreberi
+	Zanthoxylum_setulosum
+	Zanthoxylum_simulans
+	Zanthoxylum_spinosum
+	Zanthoxylum_stenophyllum
+	Zanthoxylum_tingoassuiba
+	Zanthoxylum_tragodes
+	Zanthoxylum_usambarense
+	Zanthoxylum_viride
+	Zanthoxylum_wutaiense
+	Zanthoxylum_yakumontanum
+	Zanthoxylum_zanthoxyloides
+	Zieria_actites
+	Zieria_adenodonta
+	Zieria_adenophora
+	Zieria_alata
+	Zieria_arborescens
+	Zieria_aspalathoides
+	Zieria_baeuerlenii
+	Zieria_bifida
+	Zieria_boolbunda
+	Zieria_buxijugum
+	Zieria_caducibracteata
+	Zieria_cephalophila
+	Zieria_chevalieri
+	Zieria_citriodora
+	Zieria_collina
+	Zieria_compacta
+	Zieria_covenyi
+	Zieria_cytisoides
+	Zieria_distans
+	Zieria_eungellaensis
+	Zieria_exsul
+	Zieria_fraseri
+	Zieria_furfuracea
+	Zieria_graniticola
+	Zieria_granulata
+	Zieria_hindii
+	Zieria_hydroscopica
+	Zieria_inexpectata
+	Zieria_ingramii
+	Zieria_insularis
+	Zieria_involucrata
+	Zieria_laevigata
+	Zieria_lasiocaulis
+	Zieria_laxiflora
+	Zieria_littoralis
+	Zieria_madida
+	Zieria_minutiflora
+	Zieria_montana
+	Zieria_murphyi
+	Zieria_obcordata
+	Zieria_obovata
+	Zieria_odorifera
+	Zieria_oreocena
+	Zieria_parrisiae
+	Zieria_pilosa
+	Zieria_prostrata
+	Zieria_rimulosa
+	Zieria_robertsiorum
+	Zieria_robusta
+	Zieria_scopulus
+	Zieria_smithii
+	Zieria_southwellii
+	Zieria_tenuis
+	Zieria_tuberculata
+	Zieria_vagans
+	Zieria_veronicea
+	Zieria_verrucosa
+	Zieria_whitei
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] ((Cedrela_balansae:0.085427,(((((Harrisonia_abyssinica:0.017425,Harrisonia_perforata:0.016245)[&label=100]:0.011911,Harrisonia_brownii:0.041769)[&label=100]:0.03444,((Cneorum_pulverulentum:0.034011,Cneorum_tricoccon:0.065868)[&label=100]:0.02919,((Bottegoa_insignis:0.027444,(Cedrelopsis_trivalvis:1.0E-6,(Cedrelopsis_gracilis:0.01158,(Cedrelopsis_microfoliolata:1.0E-6,(Cedrelopsis_rakotozafyi:0.011742,Cedrelopsis_grevei:0.025767)[&label=83]:0.005725)[&label=81]:0.005768)[&label=53]:0.001475)[&label=94]:0.006771)[&label=77]:0.008931,Ptaeroxylon_obliquum:0.016056)[&label=98]:0.014437)[&label=100]:0.035922)[&label=100]:0.012426,(((Spathelia_brittonii:0.024588,((((Spathelia_wrightii:0.003206,(Spathelia_coccinea:0.003473,(Spathelia_simplex:0.010699,Spathelia_glabrescens:0.001307)[&label=97]:6.68E-4)[&label=99]:0.003848)[&label=43]:9.39E-4,Spathelia_cubensis:0.001929)[&label=39]:9.38E-4,Spathelia_bahamensis:0.008283)[&label=34]:1.0E-6,(Spathelia_vernicosa:0.001291,Spathelia_splendens:6.4E-4)[&label=87]:0.001271)[&label=99]:0.009018)[&label=99]:0.011299,Dictyoloma_vandellianum:0.116196)[&label=38]:0.002196,((Sohnreyia_ulei:0.008251,Sohnreyia_terminalioides:0.00479)[&label=57]:1.0E-6,Sohnreyia_excelsa:0.035491)[&label=90]:0.020364)[&label=100]:0.055361)[&label=97,!hilight={25,0.06097847746893814,#66ffff}]:0.011564,(((Chloroxylon_swietenia:0.048626,((((Ruta_microcarpa:0.001202,Ruta_pinnata:0.003634)[&label=100]:0.004262,Ruta_oreojasme:0.002399)[&label=100]:0.007448,(Ruta_montana:0.011136,(Ruta_corsica:0.011641,((Ruta_chalepensis:0.008605,Ruta_angustifolia:0.006824)[&label=99]:0.005513,Ruta_graveolens:0.015183)[&label=89]:9.41E-4)[&label=95]:0.004909)[&label=67]:8.77E-4)[&label=100]:0.039842,(Psilopeganum_sinense:0.058699,(((Thamnosma_trifoliata:0.003262,Thamnosma_montana:0.004625)[&label=93]:0.004406,((Thamnosma_stanfordii:0.002171,(Thamnosma_texana:0.011659,Thamnosma_pailensis:0.002331)[&label=98]:0.006577)[&label=65]:0.001643,((Thamnosma_rhodesica:0.004381,Thamnosma_hirschii:0.00443)[&label=36]:0.001276,(Thamnosma_africana:0.002181,((Thamnosma_socotrana:0.001878,Thamnosma_crenata:0.004434)[&label=22]:4.7E-5,Thamnosma_somalensis:0.002178)[&label=9]:1.0E-6)[&label=22]:4.31E-4)[&label=68]:0.004795)[&label=31]:1.0E-6)[&label=96]:0.042341,Boenninghausenia_albiflora:0.047911)[&label=96]:0.025868)[&label=96]:1.0E-6)[&label=96]:0.046299)[&label=95,!hilight={22,0.047258381604374455,#ff66ff}]:0.016795,(((((Murraya_kwangsiensis:0.023468,(Murraya_euchrestifolia:0.007454,(Bergera_koenigii:0.006764,Murraya_microphylla:0.004255)[&label=100]:0.017802)[&label=97]:0.015689)[&label=68]:0.009029,(Clausena_lenis:0.025486,((((((Clausena_yunnanensis:1.0E-6,(Clausena_anisum-olens:0.011322,Clausena_emarginata:0.012085)[&label=43]:0.002633)[&label=64]:0.008739,Clausena_harmandiana:0.014256)[&label=72]:0.002137,(Clausena_heptaphylla:1.0E-6,Clausena_brevistyla:1.0E-6)[&label=61]:0.009539)[&label=9]:1.0E-6,Clausena_wallichii:0.024725)[&label=34]:0.001149,Clausena_anisata:0.018293)[&label=34]:9.31E-4,Clausena_lansium:0.027672)[&label=82]:0.003928)[&label=83]:0.003659)[&label=43]:0.003909,((Murraya_crenulata:0.021877,((((((Glycosmis_oligantha:0.00803,Glycosmis_cymosa:5.84E-4)[&label=53]:0.004126,(((((Glycosmis_mauritiana:0.019649,(Glycosmis_ovoidea:0.012894,((Glycosmis_parviflora:0.006224,(Glycosmis_suberosa:1.0E-6,Glycosmis_macrophylla:1.0E-6)[&label=71]:0.004246)[&label=39]:0.001113,Glycosmis_pseudoracemosa:0.002287)[&label=21]:0.001701)[&label=13]:1.0E-6)[&label=13]:5.3E-4,Glycosmis_chlorosperma:0.041803)[&label=10]:0.001092,((Glycosmis_cochinchinensis:0.005171,Glycosmis_longipetala:0.001236)[&label=74]:0.001723,Glycosmis_singuliflora:0.004316)[&label=3]:1.0E-6)[&label=7]:8.96E-4,Glycosmis_trifoliata:0.022497)[&label=9]:1.66E-4,Glycosmis_macrantha:1.0E-6)[&label=6]:6.17E-4)[&label=18]:9.01E-4,((Glycosmis_dinhensis:0.092799,(Glycosmis_parva:0.088084,Glycosmis_crassifolia:1.21E-4)[&label=57]:0.01235)[&label=29]:0.004352,Glycosmis_pentaphylla:0.02726)[&label=49]:0.012153)[&label=86]:0.003724,Murraya_tetramera:0.009239)[&label=88]:0.008255,(Glycosmis_esquirolii:0.005001,Murraya_paniculata:0.003063)[&label=96]:0.010312)[&label=37]:1.0E-6,Glycosmis_trichanthera:0.024569)[&label=81]:0.007024)[&label=41]:0.006453,((Micromelum_minutum:0.014558,Micromelum_hirsutum:0.034601)[&label=90]:0.005176,Micromelum_integerrimum:0.028217)[&label=95]:0.012775)[&label=21]:0.002165)[&label=33]:0.001122,((Murraya_alata:0.020559,Murraya_caloxylon:0.011076)[&label=88]:0.005848,(((Paramignya_trimera:0.052296,Paramignya_confertifolia:0.015247)[&label=57]:0.008414,Pamburus_missionis:0.019082)[&label=15]:0.002921,((((Burkillanthus_malaccensis:0.00782,((Feroniella_lucida:0.029347,Limonia_acidissima:0.029557)[&label=87]:0.00897,((Citrus_indica:0.017523,(Citrus_neocaledonica:0.005232,(Citrus_inodora:0.002488,((((Citrus_gracilis:0.008647,Citrus_wintersii:0.008232)[&label=78]:8.38E-4,Citrus_australis:0.009379)[&label=39]:2.12E-4,Citrus_australasica:0.005344)[&label=30]:3.32E-4,Citrus_glauca:0.01258)[&label=32]:5.62E-4)[&label=71]:0.001209)[&label=88]:0.00125)[&label=54]:0.001969,((Citrus_swinglei:0.013112,(Citrus_japonica:0.002015,Citrus_halimii:0.003853)[&label=37]:4.89E-4)[&label=74]:0.003182,((Citrus_hystrix:0.004989,Citrus_maxima:0.017394)[&label=69]:0.001219,(Citrus_cavaleriei:0.011015,Citrus_medica:5.07E-4)[&label=54]:0.002247)[&label=36]:0.001213)[&label=41]:0.001318)[&label=99]:0.009667)[&label=57]:0.001164)[&label=49]:6.54E-4,((Atalantia_monophylla:0.013372,(Atalantia_citroides:0.004112,Atalantia_roxburghiana:0.008316)[&label=74]:6.14E-4)[&label=93]:0.011167,(Atalantia_ceylanica:0.020183,Atalantia_buxifolia:0.011373)[&label=91]:0.004105)[&label=81]:0.004531)[&label=31]:0.001229,(((Murraya_glenieii:0.038783,(Atalantia_racemosa:0.033521,Pleiospermium_alatum:0.05571)[&label=79]:0.006105)[&label=49]:0.017855,(Pleiospermium_latialatum:0.011968,Swinglea_glutinosa:0.013193)[&label=57]:0.001196)[&label=7]:1.0E-6,(Naringi_crenulata:0.019947,((Citropsis_articulata:0.004168,Citropsis_gilletiana:0.003558)[&label=100]:0.008101,(Citropsis_daweana:0.009594,Citropsis_gabunensis:0.012119)[&label=69]:0.001257)[&label=68]:0.001408)[&label=71]:0.008823)[&label=19]:7.66E-4)[&label=28]:0.001322,((Merope_angulata:0.01163,(Monanthocitrus_cornuta:0.003509,Wenzelia_dolichophylla:0.006424)[&label=96]:0.003409)[&label=99]:0.004434,((Paramignya_lobata:0.007305,(Paramignya_scandens:0.010693,Paramignya_monophylla:0.015901)[&label=71]:0.001592)[&label=49]:0.005904,(Triphasia_trifolia:0.013081,(Aegle_marmelos:0.014883,(Aeglopsis_chevalieri:0.009409,(Balsamocitrus_dawei:0.006698,Afraegle_paniculata:0.011819)[&label=100]:0.008162)[&label=80]:0.004765)[&label=93]:0.007346)[&label=61]:0.001065)[&label=34]:0.002717)[&label=29]:8.76E-4)[&label=4]:3.25E-4)[&label=52]:0.003598)[&label=61]:0.001973)[&label=98,!hilight={89,0.01378097279137036,#ff9966}]:0.025417,((Haplophyllum_armenum:0.008493,((Haplophyllum_dshungaricum:1.0E-6,Haplophyllum_dauricum:1.0E-6)[&label=98]:0.025246,((((Haplophyllum_erythraeum:0.001915,(Haplophyllum_furfuraceum:6.23E-4,Haplophyllum_glaberrimum:0.003787)[&label=93]:0.001317)[&label=93]:0.001936,Haplophyllum_affine:0.004166)[&label=100]:0.01196,((Haplophyllum_broussonetianum:0.012982,Haplophyllum_pedicellatum:0.008165)[&label=50]:7.99E-4,((Haplophyllum_ramosissimum:1.0E-6,Haplophyllum_obtusifolium:0.004636)[&label=100]:0.009278,((Haplophyllum_rechingeri:0.008422,(Haplophyllum_villosum:0.001804,Haplophyllum_tenue:1.0E-6)[&label=100]:0.004511)[&label=37]:1.0E-6,((Haplophyllum_canaliculatum:0.00507,Haplophyllum_lissonotum:0.004449)[&label=56]:0.003788,(((Haplophyllum_myrtifolium:0.001932,Haplophyllum_cappadocicum:0.002407)[&label=46]:0.001287,(((Haplophyllum_coronatum:0.003811,(Haplophyllum_linifolium:0.002518,Haplophyllum_bastetanum:0.001258)[&label=99]:0.005285)[&label=79]:0.001026,(Haplophyllum_patavinum:0.001922,Haplophyllum_boissierianum:0.003881)[&label=82]:0.001885)[&label=38]:5.05E-4,(Haplophyllum_telephioides:0.006775,Haplophyllum_thesioides:0.001487)[&label=47]:0.001264)[&label=31]:0.001047)[&label=16]:1.0E-6,(Haplophyllum_gilesii:0.049277,((Haplophyllum_dasygynum:0.001278,Haplophyllum_blanchei:0.001638)[&label=61]:5.48E-4,((Haplophyllum_tuberculatum:0.00171,Haplophyllum_laeviusculum:0.005035)[&label=80]:0.001107,Haplophyllum_laristanicum:0.004683)[&label=43]:5.47E-4)[&label=66]:0.006794)[&label=49]:0.003096)[&label=36]:0.001014)[&label=22]:1.0E-6)[&label=79]:0.007122)[&label=6]:1.0E-6)[&label=62]:5.91E-4)[&label=76]:0.001278,(Haplophyllum_griffithianum:0.011112,(((Haplophyllum_dubium:0.006162,Haplophyllum_alberti-regelii:0.005165)[&label=100]:0.005153,((Haplophyllum_bungei:0.004948,Haplophyllum_versicolor:0.012077)[&label=92]:0.00536,(Haplophyllum_acutifolium:0.003143,Haplophyllum_robustum:0.00507)[&label=70]:6.41E-4)[&label=53]:0.001253)[&label=23]:1.0E-6,Haplophyllum_bucharicum:0.010784)[&label=99]:0.004429)[&label=92]:0.003741)[&label=39]:7.03E-4)[&label=40]:7.61E-4)[&label=98,!hilight={39,0.00755626144161653,#6666ff}]:0.112065,(Cneoridium_dumosum:0.043525,(Amyris_pinnata:0.009528,Amyris_elemifera:0.016662)[&label=96]:0.018037)[&label=99,!hilight={3,0.11696692002514922,#ffff66}]:0.022973)[&label=82]:0.001413)[&label=95]:0.013563)[&label=95]:0.010184,((((((Lunasia_amara:0.037775,((((Flindersia_pimenteliana:0.009069,((((Flindersia_schottiana:0.043484,Flindersia_bourjotiana:0.017103)[&label=53]:0.00989,(Flindersia_acuminata:0.018767,Flindersia_xanthoxyla:0.004378)[&label=73]:0.00454)[&label=36]:0.003732,Flindersia_australis:0.014591)[&label=10]:1.0E-6,(((Flindersia_dissosperma:0.009288,Flindersia_maculosa:1.0E-6)[&label=83]:0.001579,Flindersia_collina:0.042122)[&label=61]:0.005802,Flindersia_bennettii:0.003865)[&label=98]:0.038889)[&label=39]:0.00403)[&label=37]:0.001671,(((Flindersia_laevicarpa:0.005341,Flindersia_amboinensis:0.002496)[&label=57]:1.0E-6,Flindersia_fournieri:0.001167)[&label=93]:0.009955,Flindersia_brayleyana:0.023518)[&label=46]:0.007237)[&label=30]:0.003001,Flindersia_brassii:0.02853)[&label=92]:0.007643,((Geijera_cauliflora:0.005582,(Geijera_parviflora:1.0E-6,Geijera_salicifolia:0.00293)[&label=100]:0.017347)[&label=82]:0.005456,Geijera_paniculata:0.016176)[&label=99]:0.022105)[&label=53]:0.001245)[&label=83]:0.008321,((Pentaceras_australe:0.050053,((Crossosperma_velutina:0.01288,(Acradenia_euodiiformis:0.012553,(Acradenia_frankliniae:1.0E-6,Pitavia_punctata:0.021568)[&label=54]:0.003515)[&label=92]:0.009468)[&label=93]:0.018974,(Bouchardatia_neurococca:0.020829,((Bosistoa_pentacocca:0.014027,Bosistoa_transversa:0.023522)[&label=94]:0.003219,Bosistoa_medicinalis:0.012734)[&label=98]:0.007366)[&label=100]:0.014447)[&label=43]:8.37E-4)[&label=40]:0.001207,((Neoschmidia_pallida:0.075413,(Halfordia_kendack:0.050289,(Philotheca_angustifolia:0.057941,((((Philotheca_spicata:0.018728,Muiriantha_hassellii:0.022558)[&label=100]:0.042132,(((Myrtopsis_myrtoidea:0.014131,Myrtopsis_macrocarpa:0.007743)[&label=100]:0.055041,((((Asterolasia_squamuligera:0.026729,Asterolasia_hyalina:0.015839)[&label=100]:0.015415,Asterolasia_grandiflora:0.034277)[&label=100]:0.041959,(Asterolasia_muricata:0.021218,(Asterolasia_asteriscophora:0.015327,Asterolasia_phebalioides:0.006794)[&label=100]:0.011709)[&label=98]:0.007845)[&label=98]:0.019332,(((((((Nematolepis_rhytidophylla:0.00112,Nematolepis_frondosa:0.001119)[&label=40]:1.0E-6,Nematolepis_squamea:0.003365)[&label=61]:0.002107,Nematolepis_elliptica:0.003536)[&label=98]:0.018313,Nematolepis_phebalioides:0.032675)[&label=95]:0.025683,(Rhadinothamnus_euphemiae:0.027244,(Chorilaena_quercifolia:0.009432,(Rhadinothamnus_rudis:0.011271,Rhadinothamnus_anceps:0.017439)[&label=70]:0.00462)[&label=66]:0.004195)[&label=100]:0.028053)[&label=77]:0.004383,((Phebalium_distans:1.0E-6,Phebalium_woombye:1.0E-6)[&label=72]:0.005983,Phebalium_longifolium:0.009079)[&label=90]:0.036048)[&label=37]:0.003824,(Diplolaena_microcephala:0.03785,(Diplolaena_drummondii:0.002668,Diplolaena_dampieri:0.002542)[&label=98]:0.026908)[&label=78]:0.018137)[&label=46]:0.003343)[&label=18]:0.002958)[&label=10]:8.16E-4,((Philotheca_myoporoides:0.009938,Philotheca_verrucosa:0.008856)[&label=98]:0.029825,((Geleznowia_verrucosa:0.011779,(Drummondita_hassellii:0.010101,(Drummondita_calida:0.006678,Philotheca_deserti:0.01293)[&label=57]:0.006536)[&label=80]:0.008738)[&label=80]:0.005977,Philotheca_brevifolia:0.015847)[&label=98]:0.014703)[&label=50]:0.00901)[&label=21]:0.002481)[&label=24]:0.003,(((Correa_lawrenciana:0.026588,(((Correa_decumbens:0.0019,Correa_calycina:0.002856)[&label=84]:9.37E-4,((Correa_alba:0.002842,Correa_reflexa:1.0E-6)[&label=61]:9.5E-4,Correa_aemula:9.45E-4)[&label=93]:0.003046)[&label=99]:0.012632,((Correa_glabra:0.003799,Correa_eburnea:1.0E-6)[&label=84]:0.002116,(Correa_pulchella:0.007815,Correa_backhouseana:9.83E-4)[&label=27]:5.84E-4)[&label=51]:0.001721)[&label=83]:0.01034)[&label=92]:0.021112,((((Phebalium_filifolium:0.011842,(Phebalium_elegans:0.001535,Phebalium_clavatum:0.004324)[&label=67]:1.0E-6)[&label=93]:0.00676,(Phebalium_tuberculosum:0.011978,Phebalium_canaliculatum:0.009637)[&label=53]:0.002267)[&label=40]:0.001426,((Phebalium_festivum:0.005916,Phebalium_squamulosum:0.00176)[&label=53]:0.001654,Phebalium_glandulosum:0.004705)[&label=48]:0.002715)[&label=80]:0.005986,((Microcybe_pauciflora:0.045602,Microcybe_multiflora:0.011218)[&label=100]:0.01866,Microcybe_ambigua:0.025054)[&label=83]:0.006346)[&label=98]:0.027505)[&label=68]:0.004374,(((Leionema_lamprophyllum:0.00697,Leionema_carruthersii:0.011492)[&label=56]:5.7E-4,(Leionema_ralstonii:0.007646,((Leionema_phylicifolium:0.005523,Leionema_diosmeum:1.0E-6)[&label=86]:0.002301,Leionema_equestre:0.011591)[&label=62]:0.001012)[&label=61]:0.001607)[&label=99]:0.032375,(Leionema_nudum:0.010033,(Leionema_ellipticum:0.013897,(Leionema_rotundifolium:1.0E-6,Leionema_elatius:0.048246)[&label=23]:1.0E-6)[&label=60]:0.017227)[&label=43]:0.001332)[&label=79]:0.025742)[&label=71]:0.010832)[&label=15]:1.0E-6,((Philotheca_fitzgeraldii:0.046749,Eriostemon_australasius:0.061776)[&label=31]:0.002031,(Crowea_angustifolia:0.030016,(Crowea_exalata:0.011945,Crowea_saligna:1.0E-6)[&label=100]:0.052241)[&label=47]:0.006871)[&label=53]:0.002769)[&label=87]:0.007341)[&label=32]:0.003646)[&label=43]:0.005644)[&label=57]:0.006095,(((((((((Boronia_rivularis:0.007927,Boronia_floribunda:0.008085)[&label=92]:0.003333,(((Boronia_muelleri:1.0E-6,Boronia_imlayensis:1.0E-6)[&label=97]:0.006377,((Boronia_citriodora:6.78E-4,Boronia_pilosa:1.0E-6)[&label=99]:0.001322,Boronia_latipinna:0.002692)[&label=98]:0.003194)[&label=50]:1.0E-6,((Boronia_microphylla:0.001408,Boronia_safrolifera:0.00512)[&label=100]:0.002971,(Boronia_thujona:0.00196,Boronia_pinnata:0.00294)[&label=98]:0.002102)[&label=100]:0.004741)[&label=86]:0.003425)[&label=99]:0.007641,(Boronia_rhomboidea:0.010249,(Boronia_deanei:0.00943,Boronia_serrulata:0.013443)[&label=100]:0.008055)[&label=76]:0.001383)[&label=80]:0.003093,Boronia_falcifolia:0.02497)[&label=84]:0.004355,Boronia_filifolia:0.034487)[&label=100]:0.009063,(Boronia_crenulata:0.02205,(Boronia_gracilipes:0.010251,Boronia_heterophylla:0.009362)[&label=100]:0.016647)[&label=100]:0.010547)[&label=100]:0.023064,(Boronia_pancheri:0.007582,Boronia_parvifolia:0.008265)[&label=100]:0.008174)[&label=87]:0.003872,(((Boronia_inornata:0.053706,Boronia_alata:0.047536)[&label=88]:0.007224,((((((Boronia_lanceolata:0.017675,(Boronia_bowmanii:0.005602,Boronia_squamipetala:0.007652)[&label=100]:0.018888)[&label=98]:0.00681,((Boronia_keysii:0.001913,Boronia_rosmarinifolia:0.002382)[&label=100]:0.008053,(Boronia_ledifolia:0.007246,Boronia_granitica:0.004016)[&label=100]:0.003961)[&label=61]:0.001299)[&label=62]:0.001469,(Boronia_alulata:0.019948,(Boronia_excelsa:0.004295,Boronia_repanda:0.003296)[&label=100]:0.009136)[&label=36]:0.001297)[&label=46]:0.001879,Boronia_lanuginosa:0.029209)[&label=51]:0.001035,Boronia_ternata:0.01308)[&label=99]:0.032153,(Boronia_edwardsii:0.032024,Boronia_algida:0.02304)[&label=100]:0.026278)[&label=45]:0.002053)[&label=20]:5.05E-4,((Boronia_parviflora:0.02053,(Boronia_spathulata:0.001986,Boronia_denticulata:0.004178)[&label=100]:0.013413)[&label=100]:0.017802,Boronia_cymosa:0.056211)[&label=98]:0.014595)[&label=79]:0.002166)[&label=98]:0.025126,((((((((Zieria_pilosa:0.003141,(Zieria_lasiocaulis:1.0E-6,(Zieria_southwellii:0.004287,Zieria_montana:9.12E-4)[&label=72]:0.001062)[&label=99]:0.008245)[&label=57]:0.00343,((Zieria_robusta:0.003058,((Zieria_odorifera:0.002345,Zieria_covenyi:0.003659)[&label=38]:0.002976,(Zieria_caducibracteata:4.94E-4,(Zieria_oreocena:0.001212,(Zieria_murphyi:0.00244,Zieria_arborescens:0.001213)[&label=41]:1.0E-6)[&label=31]:4.15E-4)[&label=25]:8.99E-4)[&label=51]:0.001963)[&label=38]:2.47E-4,Zieria_involucrata:0.0025)[&label=48]:7.63E-4)[&label=39]:0.005265,Zieria_veronicea:0.007251)[&label=20]:0.001471,((((((((Zieria_rimulosa:0.003354,(Zieria_prostrata:0.001994,Zieria_smithii:9.65E-4)[&label=96]:0.005025)[&label=18]:1.0E-6,((Zieria_graniticola:3.04E-4,Zieria_inexpectata:0.001841)[&label=99]:0.001225,Zieria_hindii:0.001833)[&label=32]:3.03E-4)[&label=9]:1.0E-6,Zieria_whitei:3.07E-4)[&label=13]:1.0E-6,((Zieria_alata:0.00153,Zieria_madida:0.004168)[&label=47]:0.002057,(Zieria_obovata:0.004006,(((Zieria_robertsiorum:1.0E-6,Zieria_eungellaensis:6.1E-4)[&label=50]:1.0E-6,Zieria_actites:6.43E-4)[&label=54]:3.37E-4,Zieria_scopulus:1.0E-6)[&label=91]:0.002723)[&label=19]:3.03E-4)[&label=6]:3.42E-4)[&label=17]:0.001996,(((Zieria_cytisoides:0.002332,Zieria_hydroscopica:0.001009)[&label=68]:9.03E-4,Zieria_compacta:0.008541)[&label=54]:0.001619,((((((Zieria_vagans:0.001571,Zieria_verrucosa:0.001201)[&label=62]:9.15E-4,(Zieria_tuberculata:0.001516,((Zieria_parrisiae:3.02E-4,Zieria_buxijugum:1.0E-6)[&label=81]:3.02E-4,Zieria_granulata:0.001513)[&label=79]:1.0E-6)[&label=86]:0.00138)[&label=36]:4.41E-4,(Zieria_minutiflora:0.006354,(Zieria_cephalophila:0.002741,(Zieria_boolbunda:0.001522,Zieria_bifida:0.002143)[&label=73]:0.001531)[&label=11]:1.0E-6)[&label=16]:3.02E-4)[&label=2]:1.0E-6,Zieria_baeuerlenii:0.004585)[&label=17]:3.04E-4,(Zieria_tenuis:0.005821,(Zieria_collina:0.002882,(Zieria_distans:0.00391,Zieria_adenodonta:9.7E-4)[&label=54]:4.88E-4)[&label=84]:0.001473)[&label=16]:2.97E-4)[&label=6]:1.0E-6,Zieria_littoralis:0.002734)[&label=11]:3.12E-4)[&label=10]:6.55E-4)[&label=36]:0.002938,(Zieria_chevalieri:0.013219,((Zieria_exsul:0.005445,(Zieria_fraseri:7.9E-4,Zieria_laxiflora:0.00194)[&label=68]:5.52E-4)[&label=60]:0.0038,Zieria_laevigata:0.00702)[&label=100]:0.005021)[&label=40]:8.67E-4)[&label=42]:0.002429,((Zieria_insularis:0.003856,Zieria_aspalathoides:0.003981)[&label=80]:0.001274,Zieria_ingramii:0.008452)[&label=64]:0.001698)[&label=40]:0.001313,(Zieria_obcordata:0.004482,(Zieria_furfuracea:0.002378,Zieria_adenophora:0.005587)[&label=99]:0.002481)[&label=98]:0.003086)[&label=22]:0.001272)[&label=33]:0.002753,Zieria_citriodora:0.007424)[&label=92]:0.033999,(Euodia_pubifolia:0.025295,((Brombya_platynema:0.023714,(Maclurodendron_porteri:0.009792,Pitaviaster_haplophyllus:0.015192)[&label=1]:0.0051)[&label=2]:0.004191,(((Euodia_montana:0.0108,Euodia_hortensis:0.008591)[&label=100]:0.005563,Euodia_hylandii:0.008206)[&label=79]:0.008709,(Euodia_tietaensis:1.0E-6,Melicope_vitiflora:0.018684)[&label=38]:0.008717)[&label=33]:0.001854)[&label=13]:0.001201)[&label=23]:0.00296)[&label=10]:0.001676,(Neobyrnesia_suberosa:0.087226,Perryodendron_parviflorum:0.035789)[&label=53]:0.005245)[&label=34]:0.009401,((Tetractomia_tetrandra:0.044862,(((((((Melicope_jonesii:0.014558,Melicope_micrococca:0.016322)[&label=15]:1.0E-6,((Melicope_maxii:0.003776,(Melicope_forbesii:0.008682,Melicope_cravenii:0.009313)[&label=94]:0.005131)[&label=15]:1.0E-6,(((Melicope_hookeri:0.013434,(Melicope_cucullata:0.007666,Melicope_crassifolia:0.008732)[&label=20]:1.0E-6)[&label=12]:8.1E-4,(((Melicope_glabra:0.006357,Melicope_macrocarpa:0.006359)[&label=91]:0.004749,((((Melicope_bonwickii:0.01817,(Melicope_pachypoda:1.0E-6,Melicope_clemensiae:0.001676)[&label=90]:0.002124)[&label=93]:0.009798,(Melicope_pachyphylla:0.003665,((Melicope_lunu-ankenda:0.002681,Melicope_viticina:0.009015)[&label=59]:7.96E-4,Melicope_subunifoliolata:0.003965)[&label=80]:0.00216)[&label=81]:0.001811)[&label=34]:0.001825,((((Melicope_obscura:0.001712,Melicope_borbonica:0.013103)[&label=100]:0.010566,(Melicope_coodeana:0.001125,Melicope_obtusifolia:0.004492)[&label=100]:0.004271)[&label=97]:0.005682,(Melicope_sambiranensis:0.004911,Melicope_madagascariensis:0.007537)[&label=61]:7.1E-4)[&label=44]:6.88E-4,(Melicope_glomerata:0.004898,Melicope_pahangensis:0.002467)[&label=64]:0.004337)[&label=15]:1.0E-6)[&label=18]:5.3E-4,Melicope_pteleifolia:0.009888)[&label=9]:1.0E-6)[&label=10]:8.39E-4,(Melicope_elleryana:0.008756,((Melicope_palawensis:0.008735,(Melicope_latifolia:0.001543,Melicope_trichantha:0.002338)[&label=75]:1.0E-6)[&label=83]:0.004629,((Melicope_nishimurae:6.02E-4,Melicope_quadrilocularis:6.06E-4)[&label=100]:0.004911,(Melicope_schraderi:6.01E-4,Melicope_denhamii:0.001905)[&label=92]:0.003218)[&label=61]:5.78E-4)[&label=33]:6.21E-4)[&label=4]:5.79E-4)[&label=1]:6.4E-5)[&label=1]:3.49E-4,((Melicope_semecarpifolia:0.019455,Melicope_anomala:0.014484)[&label=37]:0.002484,((Melicope_rhytidocarpa:0.005437,Melicope_rubra:0.007482)[&label=90]:0.003949,Melicope_accedens:0.004846)[&label=14]:1.0E-6)[&label=18]:0.003668)[&label=9]:7.28E-4)[&label=43]:0.005772)[&label=25]:0.002718,(((Melicope_durifolia:0.009775,Melicope_triphylla:0.017001)[&label=99]:0.010334,(((Melicope_polyadenia:0.005163,(Melicope_brassii:0.003654,Melicope_aneura:0.002508)[&label=83]:0.002349)[&label=100]:0.011204,(Melicope_ponapensis:0.014991,(((Melicope_retusa:0.002449,(Melicope_albiflora:0.005796,Melicope_richii:1.0E-6)[&label=38]:0.003432)[&label=63]:0.002867,Melicope_lauterbachii:0.002367)[&label=70]:0.004667,Melicope_vatiana:2.67E-4)[&label=100]:0.020612)[&label=48]:0.00127)[&label=48]:0.002108,((Melicope_remyi:0.010269,((Melicope_waialealae:0.00499,(Melicope_haleakalae:0.011611,Melicope_clusiifolia:0.003489)[&label=59]:0.001059)[&label=95]:0.003784,(((((Melicope_knudsenii:0.006304,Melicope_mucronulata:0.001796)[&label=27]:6.88E-4,(Melicope_makahae:7.02E-4,Melicope_hawaiensis:0.001744)[&label=54]:0.001747)[&label=30]:0.001393,(Melicope_pallida:6.96E-4,Melicope_haupuensis:1.0E-6)[&label=66]:0.001204)[&label=3]:1.0E-6,((Melicope_anisata:0.003448,(((Melicope_nukuhivensis:0.002203,Melicope_revoluta:0.005528)[&label=52]:0.00143,(((Melicope_rotundifolia:1.0E-6,(Melicope_hosakae:7.02E-4,Melicope_christophersenii:0.003213)[&label=44]:1.0E-6)[&label=30]:1.0E-6,(Melicope_sessilis:6.01E-4,Melicope_munroi:0.001203)[&label=30]:5.96E-4)[&label=24]:0.001788,(Melicope_wawraeana:5.96E-4,((Melicope_inopinata:0.015188,Melicope_degeneri:0.005598)[&label=30]:0.001193,Melicope_paniculata:0.001592)[&label=28]:0.00139)[&label=7]:1.0E-6)[&label=3]:5.95E-4)[&label=15]:1.0E-6,((((Melicope_orbicularis:5.99E-4,(((Melicope_volcanica:0.001249,Melicope_oahuensis:6.01E-4)[&label=19]:1.0E-6,Melicope_peduncularis:5.97E-4)[&label=9]:1.0E-6,((Melicope_molokaiensis:0.001207,Melicope_reflexa:3.22E-4)[&label=34]:2.74E-4,((Melicope_balloui:6.0E-4,Melicope_radiata:6.03E-4)[&label=29]:1.0E-6,Melicope_ovalis:0.002242)[&label=31]:7.49E-4)[&label=14]:5.95E-4)[&label=9]:0.001193)[&label=10]:5.94E-4,(Melicope_quadrangularis:0.006672,Melicope_hivaoaensis:0.007258)[&label=54]:0.00119)[&label=3]:5.93E-4,(Melicope_cruciata:0.002437,(Melicope_elliptica:0.008026,Melicope_puberula:0.0012)[&label=35]:9.01E-4)[&label=13]:8.48E-4)[&label=0]:1.0E-6,(Melicope_kavaiensis:1.0E-6,Melicope_feddei:0.001202)[&label=60]:5.94E-4)[&label=23]:0.002386)[&label=55]:0.00198)[&label=35]:0.002377,(Melicope_ovata:6.02E-4,Melicope_adscendens:0.002415)[&label=81]:0.002216)[&label=4]:7.53E-4)[&label=8]:0.001473,Melicope_barbigera:6.94E-4)[&label=50]:0.001684)[&label=92]:0.007164)[&label=74]:0.003117,Melicope_sororia:0.017749)[&label=28]:0.001171)[&label=14]:7.76E-4)[&label=68]:0.00438,((Melicope_contermina:0.009651,Melicope_broadbentiana:0.016628)[&label=98]:0.005203,(((Melicope_stellulata:6.14E-4,Melicope_trachycarpa:1.0E-6)[&label=100]:0.005874,Melicope_xanthoxyloides:0.014005)[&label=100]:0.007741,((Melicope_goilalensis:0.005083,Melicope_mucronata:0.005379)[&label=99]:0.006632,(Melicope_oblanceolata:0.009299,Melicope_petiolaris:0.009448)[&label=75]:0.0035)[&label=80]:0.001362)[&label=98]:0.006343)[&label=98]:0.007817)[&label=69]:0.001255)[&label=17]:0.002799,(((((Acronychia_wilcoxiana:0.001238,Acronychia_oblongifolia:0.004337)[&label=68]:0.001437,Acronychia_octandra:0.00635)[&label=15]:1.0E-6,((((Acronychia_acidula:0.006342,Acronychia_vestita:0.004339)[&label=77]:0.004179,(Acronychia_imperforata:0.013617,Acronychia_acronychioides:0.003629)[&label=44]:6.93E-4)[&label=49]:5.05E-4,(Medicosma_fareana:1.0E-6,(((Acronychia_pubescens:0.005516,Acronychia_littoralis:1.0E-6)[&label=70]:0.002192,(Melicope_hayesii:1.0E-6,Acronychia_suberosa:1.0E-6)[&label=54]:0.006113)[&label=17]:4.78E-4,(Acronychia_laevis:6.76E-4,(Acronychia_baeuerlenii:0.014381,Acronychia_pauciflora:0.00112)[&label=92]:0.003065)[&label=67]:1.0E-6)[&label=19]:0.001251)[&label=6]:2.84E-4)[&label=1]:1.0E-6,(Acronychia_parviflora:0.003488,(Acronychia_crassipetala:1.0E-6,(Acronychia_eungellensis:1.0E-6,Acronychia_chooreechillum:6.03E-4)[&label=19]:6.0E-4)[&label=4]:1.0E-6)[&label=5]:1.0E-6)[&label=2]:0.001018)[&label=5]:1.0E-6,Acronychia_acuminata:0.009446)[&label=18]:0.002771,(Acronychia_pedunculata:0.003922,(Acronychia_brassii:1.0E-6,((((Acronychia_murina:0.002623,(Acronychia_cartilaginea:0.001987,Acronychia_foveata:0.001972)[&label=38]:1.0E-6)[&label=26]:1.0E-6,Acronychia_reticulata:0.002281)[&label=72]:0.001882,Acronychia_pullei:0.002788)[&label=72]:0.002243,Acronychia_ledermannii:0.001543)[&label=85]:0.00269)[&label=85]:0.003668)[&label=95]:0.007255)[&label=31]:0.011124)[&label=6]:1.55E-4,((((Melicope_lucida:0.013328,(Melicope_simplex:0.00652,Melicope_ternata:0.015046)[&label=56]:0.001128)[&label=100]:0.008023,(Sarcomelicope_follicularis:0.007951,((Comptonella_baudouinii:0.005526,(Comptonella_oreophila:0.002667,(Comptonella_sessilifoliola:0.007305,Comptonella_microcarpa:0.002354)[&label=65]:0.00103)[&label=95]:0.003564)[&label=77]:0.002728,((Sarcomelicope_argyrophylla:1.0E-6,(((Melicope_polybotrya:0.011751,(Melicope_margaretae:0.005243,Melicope_capillacea:0.003815)[&label=96]:0.005274)[&label=29]:1.0E-6,(Picrella_trifoliata:0.002517,Picrella_glandulosa:1.0E-6)[&label=96]:0.00354)[&label=96]:0.002975,Picrella_ignambiensis:0.00788)[&label=69]:0.001603)[&label=27]:1.0E-6,Melicope_glaberrima:0.007666)[&label=14]:1.61E-4)[&label=21]:5.03E-4)[&label=42]:9.91E-4)[&label=35]:9.4E-4,Melicope_lasioneura:0.008405)[&label=51]:8.57E-4,Melicope_vieillardii:0.01358)[&label=72]:0.00302)[&label=2]:1.0E-6,Dutaillyea_trifoliolata:0.005088)[&label=17]:0.002953,(Medicosma_glandulosa:0.014576,(Medicosma_forsteri:0.004118,((Medicosma_elliptica:1.0E-6,Medicosma_cunninghamii:0.008871)[&label=77]:0.014579,Medicosma_sessiliflora:1.0E-6)[&label=22]:0.003353)[&label=33]:0.011756)[&label=25]:0.001573)[&label=37]:0.01049)[&label=17]:0.003993,(Cyanothamnus_coerulescens:0.03953,(Cyanothamnus_ramosus:0.04901,(Cyanothamnus_polygalifolius:0.032438,((Cyanothamnus_occidentalis:0.004309,Cyanothamnus_quadrangulus:0.005014)[&label=100]:0.025801,Cyanothamnus_nanus:0.027303)[&label=100]:0.01088)[&label=43]:0.001835)[&label=64]:0.004043)[&label=99]:0.017259)[&label=23]:0.003168)[&label=92]:0.013108)[&label=90]:0.025284)[&label=59]:0.021594)[&label=41]:0.003139)[&label=57]:0.006025,(((Vepris_soyauxii:0.008276,((Vepris_glomerata:1.0E-6,Vepris_carringtoniana:0.002119)[&label=97]:0.010685,((Vepris_heterophylla:0.014186,Vepris_nobilis:0.031751)[&label=75]:0.008843,(Toddalia_simplicifolia:0.004961,Vepris_eugeniifolia:0.003947)[&label=73]:0.009134)[&label=65]:0.013029)[&label=34]:0.005143)[&label=18]:0.004679,(Vepris_bremekampii:1.0E-6,(((Vepris_natalensis:1.0E-6,Vepris_bachmannii:1.0E-6)[&label=100]:0.008322,((Vepris_reflexa:1.0E-6,Vepris_stolzii:1.0E-6)[&label=61]:0.00498,(Vepris_hanangensis:0.005907,Vepris_fadenii:8.25E-4)[&label=100]:0.010759)[&label=24]:9.29E-4)[&label=49]:0.005608,(((Vepris_trichocarpa:0.007076,Vepris_sansibarensis:0.004196)[&label=96]:0.006383,Vepris_amaniensis:0.00357)[&label=77]:0.001907,Vepris_gerrardii:0.013308)[&label=96]:0.008422)[&label=46]:0.010407)[&label=14]:0.001076)[&label=93]:0.015523,Vepris_lanceolata:0.038076)[&label=95]:0.026397)[&label=41]:0.002272,(((Phellodendron_amurense:0.008725,(((Tetradium_austrosinense:0.008327,(Tetradium_glabrifolium:0.002591,Tetradium_trichotomum:0.009062)[&label=57]:8.55E-4)[&label=85]:0.004022,Tetradium_fraxinifolium:0.007522)[&label=99]:0.005138,Tetradium_daniellii:0.006973)[&label=97]:0.003792)[&label=99]:0.007529,(Fagaropsis_angolensis:0.01006,Fagaropsis_glabra:0.003275)[&label=100]:0.016718)[&label=99]:0.007026,((Zanthoxylum_asiaticum:0.027266,(((Zanthoxylum_viride:0.014158,Zanthoxylum_usambarense:0.011476)[&label=100]:0.011553,Zanthoxylum_poggei:0.023014)[&label=99]:0.017792,(((Zanthoxylum_ovatifoliolatum:0.003796,Zanthoxylum_chalybeum:0.003976)[&label=100]:0.023438,(((Zanthoxylum_lemairei:0.018465,(Zanthoxylum_heterophyllum:0.024182,Zanthoxylum_paniculatum:0.00539)[&label=94]:0.005889)[&label=58]:0.003021,Zanthoxylum_madagascariense:0.01027)[&label=30]:4.55E-4,(Zanthoxylum_delagoense:0.008498,(Zanthoxylum_zanthoxyloides:0.015104,Zanthoxylum_gilletii:0.021642)[&label=70]:0.001975)[&label=24]:0.004163)[&label=19]:0.001307)[&label=37]:0.003351,(((Zanthoxylum_capense:0.010094,Zanthoxylum_davyi:0.001535)[&label=100]:0.023895,((Zanthoxylum_chevalieri:0.014298,(Zanthoxylum_leprieurii:0.004001,(Zanthoxylum_deremense:0.003006,Zanthoxylum_rubescens:1.0E-6)[&label=100]:0.017971)[&label=36]:1.0E-6)[&label=69]:0.005906,Zanthoxylum_holtzianum:0.018473)[&label=96]:0.010418)[&label=69]:0.002211,Zanthoxylum_humile:1.0E-6)[&label=62]:0.001376)[&label=88]:0.009279)[&label=96]:0.013815)[&label=50]:0.004379,(((((Zanthoxylum_foliolosum:0.006616,(Zanthoxylum_tragodes:0.012831,Zanthoxylum_fagara:1.0E-6)[&label=64]:0.010482)[&label=60]:0.004671,((Zanthoxylum_americanum:0.012214,(Zanthoxylum_melanostictum:0.00438,((Zanthoxylum_clava-herculis:0.016832,Zanthoxylum_mollissimum:0.023938)[&label=82]:0.007183,((Zanthoxylum_piperitum:0.011307,((Zanthoxylum_wutaiense:0.002307,Zanthoxylum_armatum:1.0E-6)[&label=74]:0.007899,((Zanthoxylum_beecheyanum:0.003141,Zanthoxylum_piasezkii:0.003477)[&label=98]:0.001538,Zanthoxylum_simulans:0.003316)[&label=83]:0.004624)[&label=52]:0.001954)[&label=33]:0.001444,(Zanthoxylum_molle:0.011859,Zanthoxylum_acanthopodium:0.009495)[&label=39]:0.00469)[&label=96]:0.007552)[&label=36]:1.0E-6)[&label=24]:0.0046)[&label=17]:0.001071,((Zanthoxylum_nadeaudii:0.007595,Zanthoxylum_mayu:1.0E-6)[&label=19]:0.028866,(Zanthoxylum_retusum:0.027309,((Zanthoxylum_coco:0.040918,((Zanthoxylum_caribaeum:0.00803,(Zanthoxylum_ekmanii:0.012878,Zanthoxylum_rhoifolium:0.011206)[&label=39]:0.003175)[&label=33]:0.020514,(((Zanthoxylum_punctatum:0.002753,Zanthoxylum_bifoliolatum:0.003703)[&label=86]:0.005984,(Zanthoxylum_acuminatum:1.0E-6,Zanthoxylum_riedelianum:0.00152)[&label=79]:0.005059)[&label=61]:0.007087,(Zanthoxylum_panamense:1.0E-6,Zanthoxylum_setulosum:0.007843)[&label=92]:0.007263)[&label=40]:0.013975)[&label=24]:0.00374)[&label=24]:0.002463,Zanthoxylum_tingoassuiba:0.043761)[&label=28]:0.006096)[&label=27]:0.006479)[&label=2]:0.004502)[&label=0]:0.001917)[&label=1]:0.002181,(Zanthoxylum_schreberi:0.01396,(Zanthoxylum_spinosum:0.028103,Zanthoxylum_petiolare:0.009602)[&label=42]:0.003901)[&label=42]:0.001037)[&label=2]:0.001501,Zanthoxylum_flavum:0.026706)[&label=5]:0.001914,(Zanthoxylum_esquirolii:0.022277,(((Zanthoxylum_pinnatum:0.010654,(Zanthoxylum_megistophyllum:0.006022,Zanthoxylum_brachyacanthum:0.008041)[&label=57]:0.001841)[&label=46]:0.001035,Zanthoxylum_pluviatile:0.005999)[&label=71]:0.010486,(((Zanthoxylum_dissitum:0.01281,Zanthoxylum_stenophyllum:0.0038)[&label=70]:1.0E-6,(Zanthoxylum_oxyphyllum:0.004105,((Zanthoxylum_calcicola:0.007548,(Zanthoxylum_laetum:0.007246,Zanthoxylum_multijugum:1.0E-6)[&label=75]:1.0E-6)[&label=92]:0.006181,Zanthoxylum_scandens:0.008859)[&label=86]:0.004503)[&label=73]:0.002378)[&label=86]:0.008969,((((Zanthoxylum_kauaense:0.001298,Zanthoxylum_hawaiiense:9.05E-4)[&label=94]:0.009724,Zanthoxylum_dipetalum:0.011297)[&label=85]:0.004053,(Zanthoxylum_yakumontanum:0.010747,Zanthoxylum_myriacanthum:0.010377)[&label=45]:7.99E-4)[&label=43]:0.003929,((Zanthoxylum_rhetsa:0.005042,Zanthoxylum_avicennae:0.003107)[&label=84]:0.005399,(Zanthoxylum_micranthum:0.019117,Zanthoxylum_schinifolium:0.007888)[&label=6]:1.0E-6)[&label=59]:0.005891)[&label=42]:0.005734)[&label=17]:0.001583)[&label=16]:0.003287)[&label=10]:0.001231)[&label=17]:0.002068)[&label=33]:0.010066)[&label=31]:0.009556)[&label=11]:0.001174,((((Adiscanthus_fusciflorus:0.021828,((Hortia_superba:0.039011,Hortia_longifolia:0.010489)[&label=83]:0.007928,(Hortia_excelsa:0.014626,Hortia_oreadica:0.023591)[&label=76]:0.00774)[&label=89]:0.008581)[&label=91]:0.030444,(Spiranthera_guianensis:0.06667,((Toxosiphon_lindenii:0.063002,(Conchocarpus_nicaraguensis:0.036675,Angostura_granulosa:0.021597)[&label=37]:0.021181)[&label=14]:0.003508,(((Galipea_dasysperma:1.0E-6,Galipea_ciliata:0.017554)[&label=78]:0.039858,(Ravenia_spectabilis:0.023074,Ravenia_infelix:0.038085)[&label=100]:0.048719)[&label=31]:9.19E-4,((Conchocarpus_macrophyllus:0.051531,((((Conchocarpus_limae:0.007312,Conchocarpus_lilacinus:0.006338)[&label=72]:0.002144,(Conchocarpus_albiflorus:0.011822,Conchocarpus_ruber:0.004032)[&label=70]:0.00396)[&label=88]:0.004961,Conchocarpus_coeruleus:0.011599)[&label=98]:0.013368,(Conchocarpus_heterophyllus:0.037554,((Conchocarpus_mastigophorus:0.011638,(Conchocarpus_pentandrus:0.021181,Conchocarpus_odoratissimus:0.007202)[&label=65]:0.008745)[&label=64]:0.004248,Conchocarpus_minutiflorus:0.028359)[&label=57]:0.004522)[&label=32]:0.00213)[&label=86]:0.015042)[&label=82]:0.024389,((Rauia_nodosa:0.035336,(Galipea_laxiflora:0.067711,(Galipea_trifoliata:0.057671,Galipea_jasminiflora:0.018311)[&label=76]:0.005413)[&label=85]:0.014233)[&label=96]:0.019598,((((Erythrochiton_brasiliensis:0.037141,Sigmatanthus_trifoliatus:0.068441)[&label=59]:0.007556,Dryades_concinna:0.023326)[&label=3]:1.0E-6,(Neoraputia_alba:0.021744,Andreadoxa_flava:0.025707)[&label=33]:0.006096)[&label=45]:0.004149,Angostura_bracteata:0.133461)[&label=72]:0.00801)[&label=74]:0.018423)[&label=41]:0.003967)[&label=43]:0.003404)[&label=51]:0.015802)[&label=10]:0.005276)[&label=15]:0.005613,((((Ptelea_crenulata:0.005882,Ptelea_trifoliata:0.007803)[&label=100]:0.048016,((Pilocarpus_pennatifolius:0.004188,(Pilocarpus_racemosus:1.0E-6,Pilocarpus_pauciflorus:0.006253)[&label=68]:1.0E-6)[&label=94]:0.021814,((((Esenbeckia_pumila:0.025436,Raulinoa_echinata:0.016329)[&label=37]:0.002023,(Balfourodendron_riedelianum:0.023356,(Helietta_puberula:0.063469,Esenbeckia_febrifuga:0.005241)[&label=79]:0.007951)[&label=50]:0.002291)[&label=8]:1.0E-6,(Esenbeckia_berlandieri:0.014447,((Esenbeckia_leiocarpa:0.014887,Esenbeckia_grandiflora:0.02322)[&label=50]:0.010691,((Metrodorea_stipularis:0.001176,(Metrodorea_flavida:1.0E-6,(Metrodorea_maracasana:0.002048,(Helietta_apiculata:0.009384,Metrodorea_nigra:0.00127)[&label=9]:7.7E-5)[&label=22]:1.0E-6)[&label=16]:1.0E-6)[&label=18]:1.0E-6,Metrodorea_mollis:0.002301)[&label=36]:0.016494)[&label=4]:1.0E-6)[&label=17]:0.005857)[&label=71]:0.01344,(Pilocarpus_spicatus:0.007384,Pilocarpus_jaborandi:1.0E-6)[&label=100]:0.034517)[&label=26]:1.0E-6)[&label=25]:0.005001)[&label=12]:0.001941,(Calodendrum_capense:0.024614,(((Agathosma_namaquensis:0.019409,(Agathosma_ovata:0.01026,Phyllosma_capensis:0.009459)[&label=61]:0.003179)[&label=57]:0.003268,Agathosma_adenandriflora:0.022472)[&label=64]:0.002892,((Coleonema_pulchellum:0.014972,(Agathosma_muirii:0.014303,(((Agathosma_hispida:0.017696,Agathosma_lanceolata:1.0E-6)[&label=63]:0.00763,(((Agathosma_ciliaris:0.002189,Agathosma_imbricata:1.0E-6)[&label=16]:1.0E-6,(Agathosma_acutissima:1.0E-6,Agathosma_capensis:1.0E-6)[&label=64]:0.005778)[&label=38]:0.006787,Agathosma_bisulca:0.008422)[&label=33]:0.005515)[&label=78]:0.00575,(Agathosma_pubigera:1.0E-6,Agathosma_bifida:5.25E-4)[&label=81]:5.14E-4)[&label=87]:0.005618)[&label=74]:0.008183)[&label=19]:0.003867,(((Acmadenia_teretifolia:0.041974,(Acmadenia_nivenii:0.008245,(Acmadenia_rupicola:0.01064,((Acmadenia_latifolia:0.001595,Acmadenia_trigona:1.0E-6)[&label=71]:0.002391,(Adenandra_brachyphylla:0.009151,Adenandra_rotundifolia:0.014342)[&label=80]:8.79E-4)[&label=69]:0.00426)[&label=14]:1.0E-6)[&label=41]:0.005035)[&label=26]:0.001431,(Agathosma_martiana:1.0E-6,Agathosma_serpyllacea:0.00291)[&label=96]:0.013214)[&label=5]:1.0E-6,(((Agathosma_crenulata:0.00381,(Agathosma_betulina:1.0E-6,Agathosma_bathii:1.0E-6)[&label=97]:0.015358)[&label=58]:0.006447,(Euchaetis_glabra:0.010342,((((Macrostylis_tenuis:1.0E-6,(Macrostylis_squarrosa:0.002917,Macrostylis_villosa:0.005034)[&label=81]:2.82E-4)[&label=2]:1.0E-6,Euchaetis_albertiniana:1.0E-6)[&label=1]:0.006542,Macrostylis_ramulosa:0.016239)[&label=4]:0.004463,Sheilanthera_pubens:0.020177)[&label=4]:0.003024)[&label=2]:0.001131)[&label=4]:0.002225,(Diosma_hirsuta:0.014553,((Coleonema_album:0.006321,Coleonema_juniperinum:0.019091)[&label=56]:0.002514,(Euchaetis_glomerata:0.017521,(((Diosma_subulata:0.002673,Diosma_sabulosa:0.004593)[&label=84]:0.001342,(Diosma_oppositifolia:0.006238,Coleonema_pulchrum:0.012382)[&label=65]:0.002834)[&label=73]:0.004838,Diosma_acmaeophylla:0.004168)[&label=67]:0.00284)[&label=37]:0.002384)[&label=13]:6.35E-4)[&label=12]:5.46E-4)[&label=24]:0.002821)[&label=16]:0.00333)[&label=13]:1.0E-6)[&label=63]:0.023802)[&label=48]:0.01751)[&label=3]:6.08E-4,(Adenandra_uniflora:0.037434,(Peltostigma_guatemalense:0.026122,(Choisya_ternata:0.002004,Choisya_dumosa:0.032608)[&label=95]:0.004946)[&label=89]:0.008447)[&label=46]:0.010577)[&label=7]:8.86E-4)[&label=6]:6.65E-4,Conchocarpus_fontanesianus:1.0E-6)[&label=4]:3.49E-4)[&label=51]:0.00766,((Casimiroa_edulis:0.007473,Casimiroa_tetrameria:0.054587)[&label=100]:0.028152,((Dictamnus_dasycarpus:0.043396,(Orixa_japonica:0.025155,((Skimmia_multinervia:0.008017,Skimmia_anquetilia:0.004873)[&label=24]:1.0E-6,(((Skimmia_laureola:1.0E-6,Skimmia_japonica:0.006258)[&label=96]:0.00638,Skimmia_reevesiana:6.31E-4)[&label=92]:0.012029,Skimmia_arborescens:0.001773)[&label=55]:0.003189)[&label=84]:0.011655)[&label=58]:8.5E-4)[&label=51]:0.003232,Dictamnus_albus:0.056658)[&label=50]:0.003671)[&label=69]:0.010958)[&label=88,!hilight={587,0.0,#66ff99}]:0.005997)[&label=100]:0.037669)[&label=99]:0.018583):0.04916,Ailanthus_altissima:0.04916);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=58;
+	set layout.layoutType="POLAR";
+	set layout.zoom=0;
+	set legend.attribute=null;
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="label";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=13;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=true;
+	set nodeLabels.significantDigits=3;
+	set nodeShapeExternal.colourAttribute=null;
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute=null;
+	set nodeShapeInternal.colourAttribute=null;
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute=null;
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=false;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.04;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=8;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=true;
+	set trees.orderType="increasing";
+	set trees.rooting=false;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
