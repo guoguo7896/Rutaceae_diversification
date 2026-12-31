@@ -1,6 +1,18 @@
 # Opportunity is conditional: trait, climate and range effects on diversification in a species-rich angiosperm family
 
 This repository contains the molecular alignments, phylogenetic trees, trait and range data, model configurations and analysis scripts for the Rutaceae study. The main dated tree includes 764 species.
+# 
+# ![Diversification of Rutaceae](./bestShift_for_plot_RdYlBu_threshold0.25.png){width=85%}
+
+<p align="center">
+  <img src="./bestShift_for_plot_RdYlBu_threshold0.25.png" alt="Diversification of Rutaceae" width="85%">
+</p>
+
+
+*If you found this repository useful, please cite our work and/or this repo:*
+
+*_Liguo Zhang_* et al. (2027). Opportunity is conditional: trait, climate and range effects on diversification in a species-rich angiosperm family.
+
 
 ## Getting started
 
